@@ -18,7 +18,7 @@
 
 # 👋 Hi, I'm Ali Salah  
 
-🎯 **Data Analyst** | Business Information Systems Graduate  
+🎯 **Data Analyst & Business Analyst** | Business Information Systems Graduate  
 💡 Skilled in **Data Analysis, Statistics, and Business Intelligence**  
 🚀 Passionate about turning raw data into actionable insights.  
 
